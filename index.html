@@ -1,12 +1,160 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa en Orden | Electricidad y fontanería a domicilio</title>
+  <meta name="description" content="Instalaciones y reparaciones de electricidad y fontanería a domicilio. Consulta servicios y prepara una solicitud de presupuesto.">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <h1>la web del primo</h1>
+<body id="inicio">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="ancho barra">
+      <a class="marca" href="index.html"><span class="marca-icono" aria-hidden="true">⌂</span> Casa en Orden</a>
+      <nav aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#precios">Precios</a>
+        <a href="consejos.html">Consejos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="boton compacto" href="#presupuesto">Pedir presupuesto <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="portada ancho">
+      <div class="portada-texto">
+        <p class="etiqueta">ELECTRICIDAD Y FONTANERÍA A DOMICILIO</p>
+        <h1>Tu casa,<br> <em>en orden.</em></h1>
+        <p>Instalamos lámparas y enchufes, reparamos grifos y localizamos fugas en viviendas y pequeños comercios.</p>
+        <div class="acciones">
+          <a class="boton" href="#presupuesto">Cuéntanos qué necesitas <span aria-hidden="true">↗</span></a>
+          <a class="enlace" href="#servicios">Ver servicios ↓</a>
+        </div>
+      </div>
+      <figure class="foto-portada">
+        <img src="img/portada.webp" alt="Profesional con bolsa de herramientas junto a una lámpara y un grifo de cocina" width="1200" height="800">
+      </figure>
+    </section>
+    <section class="franja" id="servicios">
+      <div class="ancho bloque">
+        <h2>¿Qué necesitas arreglar?</h2>
+        <div class="columnas">
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">ϟ</span>
+            <h3>Electricidad</h3>
+            <dl>
+              <dt>Instalación de iluminación</dt><dd>Montaje y sustitución de lámparas y apliques.</dd>
+              <dt>Enchufes e interruptores</dt><dd>Valoración y sustitución de mecanismos que fallan.</dd>
+            </dl>
+          </article>
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">◈</span>
+            <h3>Fontanería</h3>
+            <dl>
+              <dt>Grifos y cisternas</dt><dd>Revisión de goteos y sustitución de piezas cuando corresponda.</dd>
+              <dt>Fugas de agua</dt><dd>Localización del origen de la fuga y valoración de la reparación.</dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="ancho bloque" id="trabajos">
+      <h2>Así se ven nuestros servicios</h2>
+      <p class="nota">Imágenes ilustrativas generadas con IA. Representan ejemplos de servicio.</p>
+      <div class="galeria">
+        <figure><img src="img/lampara.webp" alt="Lámpara colgante encendida sobre una encimera" loading="lazy"><figcaption><strong>Iluminación</strong> · Lámpara de techo para una cocina.</figcaption></figure>
+        <figure><img src="img/enchufe.webp" alt="Enchufe de pared blanco sobre una superficie beige" loading="lazy"><figcaption><strong>Mecanismos</strong> · Enchufe integrado en la pared.</figcaption></figure>
+        <figure><img src="img/grifo.webp" alt="Grifo metálico sobre el fregadero de una cocina" loading="lazy"><figcaption><strong>Fontanería</strong> · Sustitución de un grifo.</figcaption></figure>
+      </div>
+    </section>
+    <section class="ancho aviso" aria-labelledby="campana">
+      <div><h2 id="campana">Pon tu casa a punto antes de las fiestas</h2><p>Si has notado goteos, enchufes deteriorados o luces que fallan, consulta por una revisión preventiva.</p></div>
+      <a href="consejos.html" class="boton boton-claro">Ver consejos <span aria-hidden="true">↗</span></a>
+    </section>
+    <section class="ancho bloque columnas">
+      <article id="quienes">
+        <h2>Quiénes somos</h2>
+        <p>Casa en Orden es una propuesta de servicio a domicilio para viviendas y pequeños comercios. Escuchamos lo que ocurre, valoramos el problema y explicamos el alcance del trabajo antes de empezar.</p>
+        <h3>De la consulta a la reparación</h3>
+        <ol class="pasos">
+          <li><strong>Consulta.</strong> Describe la avería o la instalación que necesitas.</li>
+          <li><strong>Valoración.</strong> Revisamos la información y vemos si hace falta una visita.</li>
+          <li><strong>Presupuesto.</strong> Aclaramos qué incluye la intervención.</li>
+          <li><strong>Trabajo.</strong> Acordamos la intervención tras aceptar la propuesta.</li>
+        </ol>
+      </article>
+      <article id="precios">
+        <h2>Precios orientativos</h2>
+        <table>
+          <caption>Ejemplos de electricidad y fontanería</caption>
+          <thead><tr><th scope="col">Servicio</th><th scope="col">Ejemplo</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Instalar una lámpara</th><td>45 €</td></tr>
+            <tr><th scope="row">Cambiar un enchufe</th><td>35 €</td></tr>
+            <tr><th scope="row">Sustituir un grifo</th><td>55 €</td></tr>
+            <tr><th scope="row">Revisar una fuga</th><td>50 €</td></tr>
+          </tbody>
+        </table>
+        <p class="nota">Importes ficticios y provisionales. El presupuesto de una intervención depende de la valoración.</p>
+      </article>
+    </section>
+    <section class="franja">
+      <div class="ancho bloque">
+        <h2>Preguntas frecuentes</h2>
+        <div class="faq">
+          <article><h3>¿Hace falta una visita?</h3><p>Depende de la avería. Con la descripción inicial podemos valorar si conviene revisar la instalación en persona.</p></article>
+          <article><h3>¿Qué información os doy?</h3><p>Indica qué sucede, desde cuándo y en qué estancia ocurre.</p></article>
+          <article><h3>¿Cómo se prepara el presupuesto?</h3><p>Se revisa el alcance del trabajo y se detallan los conceptos antes de aceptar la intervención.</p></article>
+          <article><h3>¿Atendéis pequeños comercios?</h3><p>El servicio está planteado para viviendas y pequeños comercios. Describe qué necesitas para poder valorarlo.</p></article>
+          <article><h3>¿Puedo consultar por dos averías?</h3><p>Sí. Describe cada problema por separado para valorar ambos.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="ancho bloque columnas contacto" id="contacto">
+      <article>
+        <h2>Contacto y zonas de servicio</h2>
+        <p>Servicio a domicilio. Barcelona es la zona de cobertura de ejemplo. En una consulta, indica tu barrio para confirmar el desplazamiento.</p>
+        <p><strong>Correo ficticio de muestra:</strong> hola@example.com</p>
+        <table>
+          <caption>Horario provisional de atención</caption>
+          <thead><tr><th scope="col">Día</th><th scope="col">Atención</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Lunes a viernes</th><td>09:00–18:00</td></tr>
+            <tr><th scope="row">Sábado y domingo</th><td>Cerrado</td></tr>
+          </tbody>
+        </table>
+        <p class="nota">Las visitas a domicilio se acuerdan por separado.</p>
+      </article>
+      <article class="tarjeta" id="presupuesto">
+        <h2>Pide un presupuesto</h2>
+        <p id="aviso-formulario" class="nota">Simulación. Usa datos ficticios. El formulario no envía ni almacena información.</p>
+        <!-- Los campos no tienen name. El navegador los valida, pero no incorpora sus valores a la navegación. -->
+        <form action="confirmacion.html" method="get" aria-describedby="aviso-formulario" autocomplete="off">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" required maxlength="80">
+          <label for="correo">Correo electrónico</label>
+          <input id="correo" type="email" required maxlength="120">
+          <label for="servicio">Tipo de servicio</label>
+          <select id="servicio" required>
+            <option value="">Selecciona un servicio</option>
+            <option>Electricidad</option><option>Fontanería</option><option>Ambos servicios</option>
+          </select>
+          <label for="descripcion">¿Qué necesitas?</label>
+          <textarea id="descripcion" rows="4" required maxlength="600"></textarea>
+          <button type="submit" class="boton">Probar solicitud <span aria-hidden="true">↗</span></button>
+        </form>
+      </article>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="ancho barra">
+      <a class="marca" href="index.html">Casa en Orden</a>
+      <nav aria-label="Navegación del pie">
+        <a href="index.html#servicios">Servicios</a><a href="consejos.html">Consejos</a><a href="index.html#contacto">Contacto</a>
+      </nav>
+      <a class="volver" href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
 </body>
 </html>
