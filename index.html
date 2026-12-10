@@ -1,184 +1,159 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Taller de bicicletas Punto de Giro. Reparación, mantenimiento y precios orientativos.">
-  <title> Punto de Giro | Taller de bicicletas </title>
-  <link rel="stylesheet" href="/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa en Orden | Electricidad y fontanería a domicilio</title>
+  <meta name="description" content="Instalaciones y reparaciones de electricidad y fontanería a domicilio. Consulta servicios y prepara una solicitud de presupuesto.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body id="inicio">
-  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
-    <div class="contenedor barra">
-      <a class="marca" href="/index.html">Punto de Giro</a>
+    <div class="ancho barra">
+      <a class="marca" href="index.html"><span class="marca-icono" aria-hidden="true">⌂</span> Casa en Orden</a>
       <nav aria-label="Navegación principal">
         <a href="#servicios">Servicios</a>
         <a href="#precios">Precios</a>
         <a href="consejos.html">Consejos</a>
         <a href="#contacto">Contacto</a>
-        <a class="boton" href="#presupuesto">Pedir presupuesto</a>
       </nav>
+      <a class="boton compacto" href="#presupuesto">Pedir presupuesto <span aria-hidden="true">↗</span></a>
     </div>
   </header>
-
-  <main id="contenido" tabindex="-1">
-    <section class="portada" aria-labelledby="titulo">
-      <div class="contenedor columnas">
-        <div>
-          <p class="etiqueta">Taller de bicicletas</p>
-          <h1 id="titulo">Tu bici, lista para volver a rodar.</h1>
-          <p>Reparación y mantenimiento para tus desplazamientos diarios, las rutas de fin de semana y todo lo que hay entre medias.</p>
-          <a class="boton" href="#servicios">Ver servicios</a>
-          <a class="enlace-portada" href="#contacto">Contactar con el taller</a>
+  <main id="contenido">
+    <section class="portada ancho">
+      <div class="portada-texto">
+        <p class="etiqueta">ELECTRICIDAD Y FONTANERÍA A DOMICILIO</p>
+        <h1>Tu casa,<br> <em>en orden.</em></h1>
+        <p>Instalamos lámparas y enchufes, reparamos grifos y localizamos fugas en viviendas y pequeños comercios.</p>
+        <div class="acciones">
+          <a class="boton" href="#presupuesto">Cuéntanos qué necesitas <span aria-hidden="true">↗</span></a>
+          <a class="enlace" href="#servicios">Ver servicios ↓</a>
         </div>
-        <img src="/img/carretera.webp" alt="Tres bicicletas apoyadas al borde de una carretera arbolada" width="1400" height="800">
       </div>
+      <figure class="foto-portada">
+        <img src="img/portada.webp" alt="Profesional con bolsa de herramientas junto a una lámpara y un grifo de cocina" width="1200" height="800">
+      </figure>
     </section>
-
-    <section class="contenedor campana" aria-labelledby="titulo-campana">
-      <div>
-        <h2 id="titulo-campana">Revisión antes de tu próxima ruta</h2>
-        <p>Si la bici lleva tiempo parada, podemos revisar frenos, ruedas y transmisión para detectar lo que necesita atención.</p>
-      </div>
-      <a class="boton oscuro" href="#presupuesto">Consultar una revisión</a>
-    </section>
-
-    <section id="servicios" class="contenedor seccion">
-      <h2>Reparación y mantenimiento</h2>
-      <div class="rejilla">
-        <article class="tarjeta"><h3>Pinchazos y cubiertas</h3><p>Localizamos la causa del pinchazo y revisamos la cámara y la cubierta para ver qué conviene reparar o cambiar.</p></article>
-        <article class="tarjeta"><h3>Ajuste de frenos</h3><p>Revisamos el tacto de las manetas, el desgaste y el funcionamiento de la frenada.</p></article>
-        <article class="tarjeta"><h3>Cambios y transmisión</h3><p>Ajustamos el paso entre marchas y comprobamos el estado de la cadena y los piñones.</p></article>
-        <article class="tarjeta"><h3>Revisión general</h3><p>Comprobamos ruedas, frenos y transmisión para explicarte qué necesita atención primero.</p></article>
-      </div>
-    </section>
-
-    <section id="precios" class="fondo">
-      <div class="contenedor seccion columnas">
-        <div>
-          <h2>Precios orientativos</h2>
-          <p id="nota-precios">Importes ficticios y provisionales. El presupuesto depende de la revisión y de las piezas necesarias.</p>
-          <table aria-describedby="nota-precios">
-            <caption>Trabajos habituales</caption>
-            <thead><tr><th scope="col">Servicio</th><th scope="col">Ejemplo</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Reparar pinchazo</th><td>12 €</td></tr>
-              <tr><th scope="row">Ajustar frenos</th><td>18 €</td></tr>
-              <tr><th scope="row">Ajustar cambios</th><td>20 €</td></tr>
-              <tr><th scope="row">Revisión general</th><td>35 €</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div id="horarios">
-          <h2>Horarios de atención</h2>
-          <p id="nota-horario">Horario provisional de ejemplo.</p>
-          <table aria-describedby="nota-horario">
-            <caption>Horario semanal</caption>
-            <thead><tr><th scope="col">Días</th><th scope="col">Horario</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Lunes a viernes</th><td>10:00–14:00 y 16:00–19:00</td></tr>
-              <tr><th scope="row">Sábado</th><td>10:00–13:00</td></tr>
-              <tr><th scope="row">Domingo</th><td>Cerrado</td></tr>
-            </tbody>
-          </table>
+    <section class="franja" id="servicios">
+      <div class="ancho bloque">
+        <h2>¿Qué necesitas arreglar?</h2>
+        <div class="columnas">
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">ϟ</span>
+            <h3>Electricidad</h3>
+            <dl>
+              <dt>Instalación de iluminación</dt><dd>Montaje y sustitución de lámparas y apliques.</dd>
+              <dt>Enchufes e interruptores</dt><dd>Valoración y sustitución de mecanismos que fallan.</dd>
+            </dl>
+          </article>
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">◈</span>
+            <h3>Fontanería</h3>
+            <dl>
+              <dt>Grifos y cisternas</dt><dd>Revisión de goteos y sustitución de piezas cuando corresponda.</dd>
+              <dt>Fugas de agua</dt><dd>Localización del origen de la fuga y valoración de la reparación.</dd>
+            </dl>
+          </article>
         </div>
       </div>
     </section>
-
-    <section id="galeria" class="contenedor seccion">
-      <h2>Bicicletas y trabajos habituales</h2>
-      <p>Ejemplos ilustrativos de lo que se puede revisar en cada tipo de bici.</p>
-      <div class="rejilla galeria">
-        <figure class="tarjeta">
-          <img src="/img/urbana.webp" alt="Bicicletas urbanas, una de ellas con portaequipajes delantero" width="900" height="550" loading="lazy">
-          <figcaption><h3>Urbana</h3><p>Revisión de cubiertas y pinchazos para el uso diario.</p><a href="https://www.bicycling.com/bikes-gear/a22540377/commuter-bike/">Foto de Bicycling</a></figcaption>
-        </figure>
-        <figure class="tarjeta">
-          <img src="/img/montana.webp" alt="Bicicleta de montaña negra y naranja junto a un árbol" width="900" height="550" loading="lazy">
-          <figcaption><h3>Montaña</h3><p>Comprobación de frenos y ruedas después de rutas por tierra.</p><a href="https://unsplash.com/s/photos/mountain-bike-trail">Foto de Unsplash</a></figcaption>
-        </figure>
-        <figure class="tarjeta">
-          <img src="/img/carretera.webp" alt="Bicicleta roja de carretera con manillar curvo junto a otras dos bicicletas" width="900" height="550" loading="lazy">
-          <figcaption><h3>Carretera</h3><p>Ajuste del cambio y revisión de la transmisión antes de una salida larga.</p><a href="https://cyclinggearshub.in/blogs/news/new-trek-bicycles">Foto de Cycling Gears Hub</a></figcaption>
-        </figure>
+    <section class="ancho bloque" id="trabajos">
+      <h2>Así se ven nuestros servicios</h2>
+      <p class="nota">Imágenes ilustrativas generadas con IA. Representan ejemplos de servicio.</p>
+      <div class="galeria">
+        <figure><img src="img/lampara.webp" alt="Lámpara colgante encendida sobre una encimera" loading="lazy"><figcaption><strong>Iluminación</strong> · Lámpara de techo para una cocina.</figcaption></figure>
+        <figure><img src="img/enchufe.webp" alt="Enchufe de pared blanco sobre una superficie beige" loading="lazy"><figcaption><strong>Mecanismos</strong> · Enchufe integrado en la pared.</figcaption></figure>
+        <figure><img src="img/grifo.webp" alt="Grifo metálico sobre el fregadero de una cocina" loading="lazy"><figcaption><strong>Fontanería</strong> · Sustitución de un grifo.</figcaption></figure>
       </div>
     </section>
-
-    <section id="nosotros" class="fondo">
-      <div class="contenedor seccion columnas">
-        <div>
-          <h2>Quiénes somos</h2>
-          <p>Punto de Giro es un taller ficticio de reparación y mantenimiento. Está pensado tanto para quien usa la bici para ir a clase o al trabajo como para quien sale de ruta los fines de semana.</p>
-          <p>Nuestra forma de trabajar es explicar qué hemos visto, qué conviene hacer y cuánto costaría antes de empezar.</p>
-          <a href="consejos.html">Leer los consejos para cuidar tu bici</a>
-        </div>
-        <div id="proceso">
-          <h2>De la recepción a la recogida</h2>
-          <ol class="pasos">
-            <li><strong>Recepción y revisión.</strong> Nos cuentas el problema y comprobamos la bici.</li>
-            <li><strong>Presupuesto.</strong> Te explicamos el trabajo y las piezas que harían falta.</li>
-            <li><strong>Reparación.</strong> Se hacen los trabajos acordados y se comprueba el resultado.</li>
-            <li><strong>Recogida.</strong> Te explicamos lo que se ha hecho y qué conviene vigilar.</li>
-          </ol>
+    <section class="ancho aviso" aria-labelledby="campana">
+      <div><h2 id="campana">Pon tu casa a punto antes de las fiestas</h2><p>Si has notado goteos, enchufes deteriorados o luces que fallan, consulta por una revisión preventiva.</p></div>
+      <a href="consejos.html" class="boton boton-claro">Ver consejos <span aria-hidden="true">↗</span></a>
+    </section>
+    <section class="ancho bloque columnas">
+      <article id="quienes">
+        <h2>Quiénes somos</h2>
+        <p>Casa en Orden es una propuesta de servicio a domicilio para viviendas y pequeños comercios. Escuchamos lo que ocurre, valoramos el problema y explicamos el alcance del trabajo antes de empezar.</p>
+        <h3>De la consulta a la reparación</h3>
+        <ol class="pasos">
+          <li><strong>Consulta.</strong> Describe la avería o la instalación que necesitas.</li>
+          <li><strong>Valoración.</strong> Revisamos la información y vemos si hace falta una visita.</li>
+          <li><strong>Presupuesto.</strong> Aclaramos qué incluye la intervención.</li>
+          <li><strong>Trabajo.</strong> Acordamos la intervención tras aceptar la propuesta.</li>
+        </ol>
+      </article>
+      <article id="precios">
+        <h2>Precios orientativos</h2>
+        <table>
+          <caption>Ejemplos de electricidad y fontanería</caption>
+          <thead><tr><th scope="col">Servicio</th><th scope="col">Ejemplo</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Instalar una lámpara</th><td>45 €</td></tr>
+            <tr><th scope="row">Cambiar un enchufe</th><td>35 €</td></tr>
+            <tr><th scope="row">Sustituir un grifo</th><td>55 €</td></tr>
+            <tr><th scope="row">Revisar una fuga</th><td>50 €</td></tr>
+          </tbody>
+        </table>
+        <p class="nota">Importes ficticios y provisionales. El presupuesto de una intervención depende de la valoración.</p>
+      </article>
+    </section>
+    <section class="franja">
+      <div class="ancho bloque">
+        <h2>Preguntas frecuentes</h2>
+        <div class="faq">
+          <article><h3>¿Hace falta una visita?</h3><p>Depende de la avería. Con la descripción inicial podemos valorar si conviene revisar la instalación en persona.</p></article>
+          <article><h3>¿Qué información os doy?</h3><p>Indica qué sucede, desde cuándo y en qué estancia ocurre.</p></article>
+          <article><h3>¿Cómo se prepara el presupuesto?</h3><p>Se revisa el alcance del trabajo y se detallan los conceptos antes de aceptar la intervención.</p></article>
+          <article><h3>¿Atendéis pequeños comercios?</h3><p>El servicio está planteado para viviendas y pequeños comercios. Describe qué necesitas para poder valorarlo.</p></article>
+          <article><h3>¿Puedo consultar por dos averías?</h3><p>Sí. Describe cada problema por separado para valorar ambos.</p></article>
         </div>
       </div>
     </section>
-
-    <section id="preguntas" class="contenedor seccion">
-      <h2>Preguntas frecuentes</h2>
-      <div class="rejilla">
-        <article class="tarjeta"><h3>¿Hace falta cita?</h3><p>Consulta la disponibilidad del taller antes de desplazarte.</p></article>
-        <article class="tarjeta"><h3>¿Cuánto tarda una revisión?</h3><p>Depende de lo que se detecte, de la carga del taller y de la disponibilidad de piezas.</p></article>
-        <article class="tarjeta"><h3>¿Qué debo traer?</h3><p>Trae la bici y cuenta cuándo aparece el problema. Si tienes una referencia de la pieza afectada, puede ayudar.</p></article>
-        <article class="tarjeta"><h3>¿Puedo conocer el precio antes?</h3><p>La tabla muestra ejemplos. La revisión de la bici permite preparar un presupuesto concreto.</p></article>
-        <article class="tarjeta"><h3>¿Puedo llevar una bici de montaña?</h3><p>Sí, la revisión se puede plantear para bicicletas urbanas, de carretera y de montaña.</p></article>
-      </div>
-    </section>
-
-    <section class="fondo">
-      <div class="contenedor seccion columnas">
-        <div id="contacto">
-          <h2>Contacto y ubicación</h2>
-          <p>Esta web es una práctica. El correo <strong>taller@puntodegiro.example</strong> es ficticio.</p>
-          <h3>Cómo llegar</h3>
-          <p>La dirección está pendiente. En la web del taller se podría consultar aquí la dirección confirmada antes de planificar el trayecto.</p>
-          <a href="#horarios">Consultar el horario de ejemplo</a>
-        </div>
-        <div id="presupuesto" class="tarjeta">
-          <h2>Solicitar presupuesto</h2>
-          <p id="nota-formulario">Simulación. Usa datos inventados. El formulario no envía ni guarda los valores.</p>
-          <!-- Sin atributos name, el navegador valida los campos y no incluye sus valores al navegar. -->
-          <form action="index.html#simulacion" method="get" aria-describedby="nota-formulario">
-            <label for="nombre">Nombre</label>
-            <input id="nombre" type="text" required maxlength="80" autocomplete="off">
-            <label for="correo">Correo electrónico</label>
-            <input id="correo" type="email" required maxlength="120" autocomplete="off">
-            <label for="servicio">Tipo de servicio</label>
-            <select id="servicio" required>
-              <option value="">Selecciona un servicio</option>
-              <option>Pinchazos y cubiertas</option><option>Ajuste de frenos</option>
-              <option>Cambios y transmisión</option><option>Revisión general</option>
-            </select>
-            <label for="descripcion">Descripción del problema</label>
-            <textarea id="descripcion" rows="4" required maxlength="600"></textarea>
-            <button type="submit" class="boton oscuro">Probar formulario</button>
-          </form>
-          <p id="simulacion">Simulación completada. Los valores no se han enviado ni guardado.</p>
-        </div>
-      </div>
+    <section class="ancho bloque columnas contacto" id="contacto">
+      <article>
+        <h2>Contacto y zonas de servicio</h2>
+        <p>Servicio a domicilio. Barcelona es la zona de cobertura de ejemplo. En una consulta, indica tu barrio para confirmar el desplazamiento.</p>
+        <p><strong>Correo ficticio de muestra:</strong> hola@example.com</p>
+        <table>
+          <caption>Horario provisional de atención</caption>
+          <thead><tr><th scope="col">Día</th><th scope="col">Atención</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Lunes a viernes</th><td>09:00–18:00</td></tr>
+            <tr><th scope="row">Sábado y domingo</th><td>Cerrado</td></tr>
+          </tbody>
+        </table>
+        <p class="nota">Las visitas a domicilio se acuerdan por separado.</p>
+      </article>
+      <article class="tarjeta" id="presupuesto">
+        <h2>Pide un presupuesto</h2>
+        <p id="aviso-formulario" class="nota">Simulación. Usa datos ficticios. El formulario no envía ni almacena información.</p>
+        <!-- Los campos no tienen name. El navegador los valida, pero no incorpora sus valores a la navegación. -->
+        <form action="confirmacion.html" method="get" aria-describedby="aviso-formulario" autocomplete="off">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" required maxlength="80">
+          <label for="correo">Correo electrónico</label>
+          <input id="correo" type="email" required maxlength="120">
+          <label for="servicio">Tipo de servicio</label>
+          <select id="servicio" required>
+            <option value="">Selecciona un servicio</option>
+            <option>Electricidad</option><option>Fontanería</option><option>Ambos servicios</option>
+          </select>
+          <label for="descripcion">¿Qué necesitas?</label>
+          <textarea id="descripcion" rows="4" required maxlength="600"></textarea>
+          <button type="submit" class="boton">Probar solicitud <span aria-hidden="true">↗</span></button>
+        </form>
+      </article>
     </section>
   </main>
-
   <footer class="pie">
-    <div class="contenedor barra">
-      <a class="marca" href="index.html">Punto de Giro</a>
-      <nav aria-label="Enlaces del pie de página">
-        <a href="#servicios">Servicios</a>
-        <a href="consejos.html">Consejos</a>
-        <a href="#contacto">Contacto</a>
-        <a class="volver" href="#inicio">↑ Volver arriba</a>
+    <div class="ancho barra">
+      <a class="marca" href="index.html">Casa en Orden</a>
+      <nav aria-label="Navegación del pie">
+        <a href="index.html#servicios">Servicios</a><a href="consejos.html">Consejos</a><a href="index.html#contacto">Contacto</a>
       </nav>
+      <a class="volver" href="#inicio">Volver arriba ↑</a>
     </div>
   </footer>
 </body>
